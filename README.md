@@ -61,3 +61,10 @@ semantic-search-engine/
 ├── .env.example
 ├── README.md
 └── run_local.bat           # One-click Windows launcher
+## Application Screenshots
+
+### Home Page
+![Luminary Search Home Page](screenshots/Luminar%20Search%20home%20page.png)
+
+### Search Results
+![Luminary Search Results](screenshots/Luminar%20search%20search%20results%20image.png)
