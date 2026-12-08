@@ -1,0 +1,30 @@
+{
+  "Lexical (BM25)": {
+    "Precision@3": 0.2917,
+    "Recall@3": 0.875,
+    "MRR": 0.875,
+    "nDCG@3": 0.875,
+    "AvgLatencyMs": 2.27
+  },
+  "Semantic (Dense)": {
+    "Precision@3": 0.3333,
+    "Recall@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@3": 1.0,
+    "AvgLatencyMs": 21.76
+  },
+  "Hybrid (RRF)": {
+    "Precision@3": 0.3333,
+    "Recall@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@3": 1.0,
+    "AvgLatencyMs": 21.46
+  },
+  "Hybrid + Reranker": {
+    "Precision@3": 0.3333,
+    "Recall@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@3": 1.0,
+    "AvgLatencyMs": 7799.19
+  }
+}

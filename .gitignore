@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Local Data & Models
+data/documents/*
+!data/documents/.gitkeep
+data/indexes/*
+!data/indexes/.gitkeep
+data/database/*
+!data/database/.gitkeep
+data/models/*
+!data/models/.gitkeep
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+*.log
+
+# TypeScript build cache
+*.tsbuildinfo
