@@ -61,6 +61,7 @@ semantic-search-engine/
 â”œâ”€â”€ .env.example
 â”œâ”€â”€ README.md
 â””â”€â”€ run_local.bat           # One-click Windows launcher
+```
 
 ## Application Screenshots
 
